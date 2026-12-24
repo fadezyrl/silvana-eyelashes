@@ -1,3 +1,4 @@
+import { DICTIONARY } from "@/lib/dictionary";
 import { SITE } from "@/lib/site";
 
 export function SiteFooter() {
@@ -5,15 +6,15 @@ export function SiteFooter() {
     <footer>
       <span className="logo serif">Silvana Eyelashes</span>
       <span>
-        <a href="#services">Services</a>
+        <a href="#services">{DICTIONARY.footer.services}</a>
         {" \u00a0 "}
-        <a href="#training">Training</a>
+        <a href="#training">{DICTIONARY.footer.training}</a>
         {" \u00a0 "}
         <a href={SITE.instagram} target="_blank" rel="noopener">
-          Instagram
+          {DICTIONARY.footer.instagram}
         </a>
       </span>
-      <span>© 2026 Silvana Eyelashes</span>
+      <span>{DICTIONARY.footer.copyright}</span>
     </footer>
   );
 }

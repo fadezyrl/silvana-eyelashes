@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
+
+import { DICTIONARY } from "@/lib/dictionary";
+
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -28,7 +31,7 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return (
+    <html lang="sq" className={`${cormorant.variable} ${manrope.variable}`}>
     <html lang="en" className={`${cormorant.variable} ${manrope.variable}`}>
       <body>{children}</body>
     </html>

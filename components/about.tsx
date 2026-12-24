@@ -1,18 +1,15 @@
 import { Photo } from "@/components/photo";
+import { DICTIONARY } from "@/lib/dictionary";
 
 export function About() {
   return (
     <section className="about" id="about">
-      <Photo name="portrait">Portrait of Silvana</Photo>
+      <Photo name="portrait">{DICTIONARY.about.portraitAlt}</Photo>
       <div>
-        <h2>Precision. Passion. Artistry.</h2>
-        <p>
-          I’m Silvana, a certified lash technician. I work with lashes and brows,
-          shaping each look around the person wearing it, with close attention
-          to the small details.
-        </p>
+        <h2>{DICTIONARY.about.title}</h2>
+        <p>{DICTIONARY.about.body}</p>
       </div>
-      <Photo name="working">Silvana at work in the studio</Photo>
+      <Photo name="working">{DICTIONARY.about.workingAlt}</Photo>
     </section>
   );
 }

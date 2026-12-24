@@ -2,6 +2,8 @@
 
 import { useEffect, useRef } from "react";
 
+import { DICTIONARY } from "@/lib/dictionary";
+
 export function HeroVideo() {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -29,7 +31,7 @@ export function HeroVideo() {
       loop
       playsInline
       preload="metadata"
-      aria-label="Silvana lash artistry"
+      aria-label={DICTIONARY.hero.videoLabel}
     >
       <source src="/assets/video/hero.mp4" type="video/mp4" />
     </video>

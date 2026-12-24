@@ -1,15 +1,11 @@
 "use client";
 
-import { hasPhoto, photoStyle } from "@/components/photo";
 import { useRef, useState } from "react";
 
-const WORKS = [
-  { name: "work1", caption: "Soft classic set" },
-  { name: "work2", caption: "Hybrid portrait" },
-  { name: "work3", caption: "Mega volume set" },
-  { name: "work4", caption: "Wispy editorial look" },
-  { name: "work5", caption: "Mega volume portrait" },
-] as const;
+import { hasPhoto, photoStyle } from "@/components/photo";
+import { DICTIONARY } from "@/lib/dictionary";
+
+const WORKS = DICTIONARY.gallery.works;
 
 export function Gallery() {
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -30,7 +26,8 @@ export function Gallery() {
     <>
       <section className="gallery" id="gallery">
         <h2>
-          Every Set, <em>A Signature.</em>
+          {DICTIONARY.gallery.titleBefore}
+          <em>{DICTIONARY.gallery.titleEm}</em>
         </h2>
         <div className="wall">
           {WORKS.map((work) => {
@@ -54,7 +51,7 @@ export function Gallery() {
       </section>
       <dialog ref={dialogRef}>
         <button className="close" type="button" onClick={closeDialog}>
-          Close
+          {DICTIONARY.gallery.close}
         </button>
         <div
           className="ph"
@@ -63,7 +60,7 @@ export function Gallery() {
           {active
             ? previewFilled
               ? ""
-              : `${active.caption} (photo to come)`
+              : `${active.caption} (${DICTIONARY.gallery.photoSoon})`
             : null}
         </div>
       </dialog>
