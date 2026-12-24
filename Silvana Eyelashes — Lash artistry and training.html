@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Silvana Eyelashes — Lash artistry and training</title>
+<meta name="claude:search" content="Website for Silvana Eyelashes, a lash and brow artist who also offers lash training. Visitors browse lash styles and a gallery, read aftercare and get in touch to book. Editorial beauty-magazine look in pearl, mauve and plum.">
+<meta name="description" content="Lash extensions, lash and brow lamination, and lash training with Silvana.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F1EF;--text:#292629;--soft:#75636A;--mist:#D8CFCE;--mauve:#B49FA4;--plum:#75636A;--pearl:#F3F1EF;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#292629;--text:#F3F1EF;--soft:#D8CFCE;--mist:#4a4146;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#292629;--text:#F3F1EF;--soft:#D8CFCE;--mist:#4a4146;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:300 16px/1.7 Manrope,sans-serif;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;line-height:1.05}
+h1{font-size:clamp(3.2rem,8vw,7.4rem)}h2{font-size:clamp(2.4rem,5vw,4.4rem)}h3{font-size:2rem}em{font-weight:300}
+a{color:inherit;text-underline-offset:5px}:focus-visible{outline:2px solid var(--mauve);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:11;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 5vw;font-size:.85rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:12}
+.logo{font-size:1.6rem;text-decoration:none}nav{display:flex;gap:1.6rem}nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--text);color:var(--bg);padding:.8rem 1.6rem;text-decoration:none;font-weight:400;transition:background .3s}.btn:hover{background:var(--plum);color:#F3F1EF}
+section{padding:clamp(4rem,10vw,9rem) 5vw}
+.ph{background:linear-gradient(var(--mist),var(--mist));display:flex;align-items:flex-end;padding:1rem;color:var(--text);font-size:.75rem;line-height:1.4;border:0;width:100%;text-align:left;font-family:inherit;background-size:cover;background-position:center}
+.almond{clip-path:ellipse(50% 36% at 50% 50%);align-items:center;justify-content:center;text-align:center}
+.hero{display:grid;grid-template-columns:5fr 7fr;align-items:center;gap:2vw;min-height:86vh;padding-top:2rem}
+.hero h1{position:relative;z-index:2}.hero p{max-width:34ch;margin:1.8rem 0}
+.hero .ph{height:min(80vh,760px);margin-right:-5vw;width:calc(100% + 5vw);background-color:var(--mauve);color:#292629}
+.about{display:grid;grid-template-columns:4fr 3fr 3fr;gap:4vw;align-items:start}
+.about .ph{aspect-ratio:3/4}.about .ph+div+.ph{aspect-ratio:1;margin-top:9rem}.about p{margin-top:1.5rem}
+.services h2{max-width:11ch;margin-bottom:4rem}
+.svc{display:grid;grid-template-columns:repeat(12,1fr);gap:2vw;align-items:center;margin-bottom:3rem}
+.svc div{grid-column:2/6}.svc .ph{grid-column:7/12;grid-row:1;aspect-ratio:16/9}
+.svc:nth-of-type(even) div{grid-column:8/13}.svc:nth-of-type(even) .ph{grid-column:2/7;aspect-ratio:5/4}
+.svc:nth-of-type(3n) .ph{aspect-ratio:21/8}
+.gallery{background:#292629;color:#F3F1EF}.gallery h2{text-align:right;margin-bottom:3rem}
+.wall{display:grid;grid-template-columns:repeat(12,1fr);gap:1.2vw}.wall .ph{background-color:#4a4146;color:#F3F1EF;cursor:zoom-in;transition:opacity .4s}.wall .ph:hover{opacity:.75}
+.wall button:nth-child(1){grid-column:1/9;height:30rem}.wall button:nth-child(2){grid-column:9/13;height:22rem;align-self:end}
+.wall button:nth-child(3){grid-column:2/5;height:24rem}.wall button:nth-child(4){grid-column:5/13;height:15rem}.wall button:nth-child(5){grid-column:4/11;height:19rem}
+.moment{padding:0;position:relative}.moment>.ph{height:85vh;background-color:var(--mauve);color:#292629;align-items:flex-start}
+.moment div+div{background:var(--plum);color:#F3F1EF;max-width:34rem;padding:3rem 5vw;margin:-9rem 0 0 auto;position:relative}.moment p{margin-top:1rem}
+.training{background:var(--mist);text-align:center}.training h2{font-style:italic;font-size:clamp(3rem,9vw,8rem)}
+.training p{max-width:52ch;margin:2rem auto}.strip{display:flex;justify-content:center;align-items:center;gap:2vw;margin-top:4rem}.strip .ph{background-color:var(--bg);max-width:18rem;aspect-ratio:2/3;border-radius:99px 99px 0 0;text-align:center;justify-content:center}.strip .ph+.ph{aspect-ratio:1;border-radius:50%;align-items:center}
+.care{display:grid;grid-template-columns:1fr 1fr;gap:6vw}.care details{border-bottom:1px solid var(--mauve);padding:1.2rem 0}.care summary{cursor:pointer;font:500 1.6rem 'Cormorant Garamond',serif}.care p{margin-top:.6rem}.note{font-size:.8rem;color:var(--soft);margin-top:1.5rem}
+.book{background:var(--plum);color:#F3F1EF;text-align:center}.book .btn{background:#F3F1EF;color:#292629;margin:2.5rem .4rem}
+.book dl{display:flex;flex-wrap:wrap;justify-content:center;gap:3rem}.book dt{font:italic 1.5rem 'Cormorant Garamond',serif}
+footer{padding:4rem 5vw 2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem;font-size:.85rem}
+dialog{margin:auto;width:min(92vw,900px);border:0;background:#292629;color:#F3F1EF;padding:1rem}dialog::backdrop{background:#292629ee}dialog .ph{height:70vh;background-color:#4a4146;color:#F3F1EF;background-size:contain;background-repeat:no-repeat}dialog button.close{background:none;border:0;color:inherit;font:inherit;padding:.5rem;cursor:pointer}
+@media(max-width:760px){
+nav{display:none}
+.hero,.about,.care{grid-template-columns:1fr}.hero .ph{order:-1;height:42vh;margin:0 -5vw;width:100vw}.hero{gap:0;padding-top:0}
+.about .ph+div+.ph{margin:0 0 0 35%}
+.svc,.svc:nth-of-type(n){display:block}.svc .ph{margin-bottom:1rem}.svc:nth-of-type(even){padding-left:12%}.svc:nth-of-type(odd){padding-right:12%}
+.wall{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.wall button:nth-child(n){flex:0 0 78%;height:26rem;align-self:auto;scroll-snap-align:center}
+.strip .ph{font-size:.65rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><a class="logo serif" href="#top">Silvana</a><nav><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#training">Training</a><a href="#care">Aftercare</a></nav><a class="btn" href="#book">Book</a></header>
+<main id="top">
+<section class="hero">
+ <div><h1>Where Every Detail <em>Defines Beauty.</em></h1><p>Expert lash artistry, thoughtfully tailored to enhance your natural beauty.</p><a class="btn" href="#book">Book an appointment</a></div>
+ <div class="ph almond" data-photo="hero">Photo to come: signature lash close-up</div>
+</section>
+<section class="about" id="about">
+ <div class="ph" data-photo="portrait">Photo to come: portrait of Silvana</div>
+ <div><h2>Precision. Passion. Artistry.</h2><p>I’m Silvana, a certified lash technician. I work with lashes and brows, shaping each look around the person wearing it, with close attention to the small details.</p></div>
+ <div class="ph" data-photo="working">Photo to come: Silvana at work</div>
+</section>
+<section class="services" id="services">
+ <h2>A Style for Every Expression.</h2>
+ <div class="svc"><div><h3>Classic Lashes</h3><p>One extension to one natural lash, for clean, natural definition.</p></div><div class="ph" data-photo="classic">Classic set close-up</div></div>
+ <div class="svc"><div><h3>Volume Lashes</h3><p>Fine handmade fans that give a fuller, soft finish.</p></div><div class="ph" data-photo="volume">Volume set close-up</div></div>
+ <div class="svc"><div><h3>Mega Volume</h3><p>Very fine fans layered for the densest, most dramatic line.</p></div><div class="ph" data-photo="mega">Mega volume close-up</div></div>
+ <div class="svc"><div><h3>Wispy Lashes</h3><p>Varied lengths that create a feathered, textured effect.</p></div><div class="ph" data-photo="wispy">Wispy set close-up</div></div>
+ <div class="svc"><div><h3>Hybrid Lashes</h3><p>A blend of classic and volume, defined yet full.</p></div><div class="ph" data-photo="hybrid">Hybrid set close-up</div></div>
+ <div class="svc"><div><h3>Lash &amp; Brow Lamination</h3><p>Lifts natural lashes and sets brows into a neat shape, without extensions.</p></div><div class="ph" data-photo="lamination">Lamination result</div></div>
+</section>
+<section class="gallery" id="gallery">
+ <h2>Every Set, <em>A Signature.</em></h2>
+ <div class="wall"><button class="ph" data-photo="work1">Client work 1</button><button class="ph" data-photo="work2">Client work 2</button><button class="ph" data-photo="work3">Client work 3</button><button class="ph" data-photo="work4">Client work 4</button><button class="ph" data-photo="work5">Client work 5</button></div>
+</section>
+<section class="moment">
+ <div class="ph" data-photo="studio">Photo to come: the studio or a treatment</div>
+ <div><h2>Your Moment of Beauty.</h2><p>Time set aside for you, personal attention, and a look chosen together.</p></div>
+</section>
+<section class="training" id="training">
+ <h2>Learn the Art of Lashes.</h2>
+ <p>Silvana also teaches lash artistry. Get in touch to ask about current training, dates and what’s included.</p>
+ <a class="btn" data-contact="training" href="https://www.instagram.com/silvana_eyelashess/" target="_blank" rel="noopener">Ask about training</a>
+ <div class="strip"><div class="ph" data-photo="training1">Training photo</div><div class="ph" data-photo="training2">Practice detail</div></div>
+</section>
+<section class="care" id="care">
+ <div><h2>Beautiful Lashes, <em>Thoughtfully Maintained.</em></h2><p class="note">General guidance, pending Silvana’s approval.</p></div>
+ <div>
+  <details open><summary>The first day</summary><p>Keep new extensions dry and away from steam for as long as your artist advises.</p></details>
+  <details><summary>Daily care</summary><p>Cleanse gently with a lash-safe, oil-free product and brush with a clean spoolie. Avoid rubbing or pulling.</p></details>
+  <details><summary>Removal</summary><p>Never pick or pull extensions off. Book a professional removal.</p></details>
+  <details><summary>If something feels wrong</summary><p>For pain, swelling or irritation, contact your artist and seek medical advice.</p></details>
+ </div>
+</section>
+<section class="book" id="book">
+ <h2>Ready for Your Signature Look?</h2>
+ <a class="btn" href="https://www.instagram.com/silvana_eyelashess/" target="_blank" rel="noopener">Message on Instagram</a><a class="btn" id="wa" hidden target="_blank" rel="noopener">Message on WhatsApp</a>
+ <dl><div><dt>Studio</dt><dd id="loc">Location to be confirmed</dd></div><div><dt>Hours</dt><dd id="hrs">Hours to be confirmed</dd></div></dl>
+</section>
+</main>
+<footer><span class="logo serif">Silvana Eyelashes</span><span><a href="#services">Services</a> &nbsp; <a href="#training">Training</a> &nbsp; <a href="https://www.instagram.com/silvana_eyelashess/" target="_blank" rel="noopener">Instagram</a></span><span>© 2026 Silvana Eyelashes</span></footer>
+<dialog><button class="close">Close</button><div class="ph"></div></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+/* Fill these in once confirmed. Photos: name -> image URL or data URI. */
+const SITE={whatsapp:"",location:"",hours:"",photos:{}};
+document.querySelectorAll('[data-photo]').forEach(e=>{const u=SITE.photos[e.dataset.photo];if(u){e.style.backgroundImage=`url("${u}")`;e.setAttribute('role','img');e.setAttribute('aria-label',e.textContent);e.style.color='transparent'}});
+if(SITE.whatsapp){const w=document.getElementById('wa');w.href='https://wa.me/'+SITE.whatsapp;w.hidden=false}
+if(SITE.location)document.getElementById('loc').textContent=SITE.location;
+if(SITE.hours)document.getElementById('hrs').textContent=SITE.hours;
+const d=document.querySelector('dialog'),v=d.querySelector('.ph');
+document.querySelectorAll('.wall button').forEach(b=>b.onclick=()=>{v.style.backgroundImage=b.style.backgroundImage;v.textContent=b.style.backgroundImage?'':b.textContent+' (photo to come)';d.showModal()});
+d.querySelector('.close').onclick=()=>d.close();
+if(window.gsap&&window.ScrollTrigger&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.from('.hero .almond',{clipPath:'ellipse(50% 0% at 50% 50%)',duration:1.6,ease:'power3.inOut',clearProps:'clipPath'});
+ gsap.from('.hero h1,.hero p',{y:24,opacity:0,duration:1,stagger:.2,delay:.4});
+ gsap.utils.toArray('section:not(.hero) h2').forEach(h=>gsap.from(h,{y:30,opacity:0,duration:.9,scrollTrigger:{trigger:h,start:'top 88%'}}));
+}
+</script>
+</body>
+</html>

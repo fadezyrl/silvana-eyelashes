@@ -1,0 +1,25 @@
+/** Fill contact fields once confirmed. Photos map to files in /public/assets. */
+export const SITE = {
+  whatsapp: "",
+  location: "",
+  hours: "",
+  instagram: "https://www.instagram.com/silvana_eyelashess/",
+  photos: {
+    portrait: "/assets/silvana-portrait.jpg",
+    working: "/assets/artist-at-work.jpg",
+    classic: "/assets/classic-lash-set.jpg",
+    volume: "/assets/volume-portrait.jpg",
+    mega: "/assets/mega-volume-close-up.jpg",
+    wispy: "/assets/wispy-close-up.jpg",
+    hybrid: "/assets/hybrid-close-up.jpg",
+    lamination: "/assets/lamination-before-after.jpg",
+    work1: "/assets/classic-soft-set.jpg",
+    work2: "/assets/hybrid-portrait.jpg",
+    work3: "/assets/mega-volume-set.jpg",
+    work4: "/assets/wispy-editorial.jpg",
+    work5: "/assets/mega-volume-portrait.jpg",
+    studio: "/assets/studio-interior.jpg",
+    training1: "/assets/brow-mapping.jpg",
+    training2: "/assets/lash-set-collage.jpg",
+  } as Record<string, string>,
+};
